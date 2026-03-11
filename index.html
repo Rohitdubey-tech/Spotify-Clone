@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Spotify Clone</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Sidebar -->
+
+<div class="sidebar">
+
+<h2><i class="fa-brands fa-spotify"></i> Spotify</h2>
+
+<ul>
+
+<li onclick="showSection('home')">
+<i class="fa fa-home"></i> Home
+</li>
+
+<li onclick="showSection('search')">
+<i class="fa fa-search"></i> Search
+</li>
+
+<li onclick="showSection('library')">
+<i class="fa fa-book"></i> Library
+</li>
+
+</ul>
+
+<hr>
+
+<h3>Create Playlist</h3>
+
+<input id="playlistName" placeholder="Playlist name">
+
+<button onclick="createPlaylist()">Create</button>
+
+<div id="playlists"></div>
+
+</div>
+
+
+<!-- MAIN -->
+
+<div class="main">
+
+<!-- HOME -->
+
+<div id="home">
+
+<h1>Trending Songs</h1>
+
+<div id="songList"></div>
+
+</div>
+
+
+<!-- SEARCH -->
+
+<div id="search" style="display:none">
+
+<h1>Search Songs</h1>
+
+<input id="searchInput" placeholder="Search song..." onkeyup="searchSongs()">
+
+<div id="searchResults"></div>
+
+</div>
+
+
+<!-- LIBRARY -->
+
+<div id="library" style="display:none">
+
+<h1>Your Library</h1>
+
+<p>Your playlists will appear in the sidebar.</p>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- PLAYER -->
+
+<div class="player">
+
+<div id="songInfo">No song playing</div>
+
+<input type="range" id="progress" value="0">
+
+<div class="controls">
+
+<i class="fa-solid fa-backward" onclick="prevSong()"></i>
+
+<i class="fa-solid fa-play" id="playBtn"></i>
+
+<i class="fa-solid fa-forward" onclick="nextSong()"></i>
+
+</div>
+
+<div class="extraControls">
+
+Volume
+
+<input type="range" id="volume" min="0" max="1" step="0.01">
+
+<span id="duration">0:00</span>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

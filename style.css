@@ -1,0 +1,97 @@
+body{
+margin:0;
+font-family:Arial;
+background:#121212;
+color:white;
+}
+
+.container{
+display:flex;
+height:90vh;
+}
+
+.sidebar{
+width:250px;
+background:black;
+padding:20px;
+}
+
+.sidebar h2{
+color:#1db954;
+}
+
+.sidebar ul{
+list-style:none;
+padding:0;
+}
+
+.sidebar li{
+padding:10px;
+cursor:pointer;
+}
+
+.sidebar li:hover{
+color:#1db954;
+}
+
+.main{
+flex:1;
+padding:30px;
+overflow:auto;
+}
+
+.song{
+display:flex;
+align-items:center;
+background:#181818;
+padding:10px;
+margin-bottom:10px;
+border-radius:8px;
+}
+
+.song img{
+width:50px;
+height:50px;
+border-radius:5px;
+margin-right:10px;
+}
+
+.song button{
+margin-left:auto;
+background:#1db954;
+border:none;
+color:white;
+padding:8px;
+border-radius:50%;
+cursor:pointer;
+}
+
+.player{
+position:fixed;
+bottom:0;
+width:100%;
+background:#181818;
+padding:15px;
+text-align:center;
+}
+
+.controls i{
+font-size:25px;
+margin:10px;
+cursor:pointer;
+}
+
+.controls i:hover{
+color:#1db954;
+}
+
+#progress{
+width:60%;
+}
+
+#searchInput{
+width:60%;
+padding:10px;
+border-radius:20px;
+border:none;
+}
